@@ -1,0 +1,45 @@
+/*Reset basico*/
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+.casa {
+    display: grid;
+    /*ativa o display grid*/
+    height: 100vh;
+    background-color: aliceblue;
+    gap: 10px;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr 1fr;
+    /*fr- fração do espaço disponivel*/
+    
+
+    grid-template-areas: 
+    "quarto closet garagem garagem"
+    "sala sala banheiro cozinha"
+    ;
+}
+.quarto{
+    grid-area: quarto;
+    background-color: blue;
+}
+.closet{
+    grid-area: closet;
+    background-color: deepskyblue;
+}
+.garagem{
+    grid-area: garagem;
+    background-color: lightskyblue;
+}
+.sala{
+    grid-area: sala;
+    background-color:dodgerblue;
+}
+.banheiro{
+    grid-area: banheiro;
+    background-color: skyblue;
+}
+.cozinha{
+    grid-area: cozinha;
+    background-color:steelblue;
+}

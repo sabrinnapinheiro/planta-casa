@@ -1,0 +1,47 @@
+/*Reset basico*/
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+.container {
+    display: grid;
+    /*ativa o display grid*/
+    height: 100vh;
+    grid-template-columns: 0.5fr 1fr 1fr;
+    /*fr- fração do espaço disponivel*/
+    background-color:azure;
+    gap:5px;
+
+    grid-template-areas:
+        "cabeçalho cabeçalho cabeçalho"
+        "Aside conteúdo conteúdo"
+        "Aside seção1 seção2"
+        "rodapé rodapé rodapé"
+    ;
+}
+.item1{
+    grid-area: cabeçalho;
+    background-color: bisque;
+}
+.item2{
+    grid-area: Aside;
+    background-color: aquamarine;
+}
+.item3{
+    grid-area: conteúdo ;
+    background-color: brown;
+}
+.item4{
+    grid-area: seção1;
+    background-color:blue;
+}
+.item5{
+    grid-area: seção2;
+    background-color: crimson;
+}
+.item6{
+    grid-area: rodapé;
+    background-color: chocolate;
+}
